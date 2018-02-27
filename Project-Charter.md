@@ -4,7 +4,8 @@ Name: Centralized Healthcare
 Project Description: The project enables the development of applications / portals for the needs of medical institutions and pharmacies that will greatly improve the conditions of healthcare of patients and also to improve access to key information for healthcare.
 
 Project Objective: Secure information and more accessible healthcare
-Project Manager: 
+
+Project Manager: Valentina Cupac
 
 Project Scope: Coverage of main medical institutions and pharmacies, and availability to all citizens that have approach to the Internet
 
