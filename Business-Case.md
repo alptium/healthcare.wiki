@@ -22,12 +22,12 @@ Various options and alternatives were analyzed to determine the best way to reso
 
 2. Business Case Analysis Team
 
-Role	                Description	                                       Name/Title
-Project Manager	        Advises team on process improvement technique	       >>>>>>>>>> /Process team lead
-Team leader	        Manages the business case and project team	       >>>>>>>>>>/ Team lead/ Developer
-Software Support        Provides all software support for the project	       >>>>>>>>>>/Developer
-Software Support	Provides all software support for the project	       >>>>>>>>>>>/Developer
-Software Support	Provides all software support for the project	       >>>>>>>>>>>/Developer
+	            	                                       
+Project Manager - Advises team on process improvement technique-Valentina Cupac/Process team lead
+Team leader - Manages the business case and project team-Vasilija Joksimovic/ Team lead/ Developer
+Software Support - Provides all software support for the project- Tamara Sevic/Developer
+Software Support - Provides all software support for the project- Katarina Ristanovic/Developer
+Software Support - Provides all software support for the project- Branko Spalovic/Developer
 
 
 3.  Goals and Objectives
