@@ -1,12 +1,12 @@
-#**Centralized Healthcare**
+**#Centralized Healthcare**
 
-##**1. Executive summary**
+**##1. Executive summary**
 Many organizations and medical institutions in Serbia are investing in new programs to improve the quality of medical care without understanding the implications on the amount and type of care their patients will receive. These seemingly contradictory actions reflect an inability by citizens to accurately assess to their treatments and therapies. This paper proposes a practical method that each citizen with the access to the Internet can use to solve basic problems related to various procedures in the health care, and to identify the best benefit designs to encourage appropriate health care delivery and use. This method could also be of value to institutions in other countries that are considering implementing programs to improve citizens health.
 
-###**1.1 Issue**
+**###1.1 Issue**
 The increase of the number of citizens in giant cities brought lot of problems to institutions such as medical. The main problem that should be resolved is a decent care to each citizen. Disinformation, primarily, is the main problem in all those institutions. Doctors schedule, tours, shifts, emergency response etc. should be something transparent and available to each of their patient. Also, scheduling, adequate therapy and medicines are huge problems in our medical system that should be resolved in an easy way so each simple man could access and find all the information needed for basic health care.
 
-### **1.2 Anticipated outcomes**
+ **###1.2 Anticipated outcomes**
 This application should provide easy access to accurate and safe information needed for some basic activity due to health care. By implementing this application unnecessary rows in medical institutions will be reduced, no more guessing and waiting for medicines in pharmacies without knowing if they are even supplied with it. The main purpose of this system is saving time which means that personnel in medical institutions won’t be occupied with tons of paperwork, pressured by nervous patients so they could be completely dedicated to their job, all in purpose of high-quality care. On the other side citizens will be able to be informed about their doctors and available terms. Also, this application offers bunch of information considering medicines, so much you practically could be treated from your home.
  
 **### 1.3 Project overview**
