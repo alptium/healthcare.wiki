@@ -14,7 +14,7 @@
 *  easy access to the application
 *  constantly updating database
 
-**Identified Stakeholders: **
+**Identified Stakeholders:**
 * Project manager
 * Team members
 * Medical institutions
@@ -26,9 +26,9 @@
 
 **Constraints:** Great number of users planned and also great database needed for completion of project
 
-** Tentative Time estimates:** 4 months
+**Tentative Time estimates:** 4 months
 
-** Identified risk for the project:** 
+**Identified risk for the project:** 
 * System must be secure
 * System must be accurate and precise
 * No defined description of disease, symptoms or medicine in our database
@@ -36,10 +36,10 @@
 
 Signature of the project manager and project sponsor
 
-__________________________________
+..................................
 Project Manager
 
-__________________________________
+..................................
 Project Sponsor
 
 
