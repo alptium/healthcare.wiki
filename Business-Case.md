@@ -12,17 +12,17 @@ The increase of the number of citizens in giant cities brought lot of problems t
 
 This application should provide easy access to accurate and safe information needed for some basic activity due to health care. By implementing this application unnecessary rows in medical institutions will be reduced, no more guessing and waiting for medicines in pharmacies without knowing if they are even supplied with it. The main purpose of this system is saving time which means that personnel in medical institutions won’t be occupied with tons of paperwork, pressured by nervous patients so they could be completely dedicated to their job, all in purpose of high-quality care. On the other side citizens will be able to be informed about their doctors and available terms. Also, this application offers bunch of information considering medicines, so much you practically could be treated from your home.
  
-### ** 1.3 Project overview**
+### **1.3 Project overview**
 
 Various options and alternatives were analyzed to determine the best way to resolve problems in medical industry and to improve all the processes. The approach described herein allows us to meet some new opportunities and improve accuracy and efficiency of our medical system. Some of the ways that this technology will achieve its desired results are:
 
-•	Doctors will be able to enter all their obligations for a month in advance so their patients could be informed.
-•	Patients will be able to schedule their meeting with the doctor according the plan of doctor’s presence with opportunity to be treated immediately if it’s something urgent.
-•	All the scheduling could be done from home so no necessary rows in institutions. 
-•	Doctors will also have all the patient information available, including earlier diseases, allergies, history in treatments etc.
-•	On the other side, this project focuses on pharmacies and their basis of medicines. Citizens will be provided with information of each medicine availability that means each pharmacies should made a list of medicines and it’s quantity and to update the information automatically or even daily so patients could know where to find what they need without wondering.
-•	One of activities that is planned to be supported by this project is on line prescription and ordering medicines. 
-•	In order to make the health care easier, our application will be supply with various information about different diseases, symptoms and medicines with it’s effects, intake and side effects.
+* Doctors will be able to enter all their obligations for a month in advance so their patients could be informed.
+* Patients will be able to schedule their meeting with the doctor according the plan of doctor’s presence with opportunity to be treated immediately if it’s something urgent.
+* All the scheduling could be done from home so no necessary rows in institutions. 
+* Doctors will also have all the patient information available, including earlier diseases, allergies, history in treatments etc.
+* On the other side, this project focuses on pharmacies and their basis of medicines. Citizens will be provided with information of each medicine availability that means each pharmacies should made a list of medicines and it’s quantity and to update the information automatically or even daily so patients could know where to find what they need without wondering.
+* One of activities that is planned to be supported by this project is on line prescription and ordering medicines. 
+* In order to make the health care easier, our application will be supply with various information about different diseases, symptoms and medicines with it’s effects, intake and side effects.
 
 ## **2. Business Case Analysis Team**
 
