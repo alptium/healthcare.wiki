@@ -38,7 +38,7 @@ Various options and alternatives were analyzed to determine the best way to reso
 ## **3. Goals and Objectives**
 
 | Business Goal/Objective | Description |
-| -------- | ------- |
+| :-------- | :------- |
 | Accurate information | Web based tool will allow real-time and accurate interaction between doctors and patients |
 | Improve staff efficiency | With less paperwork staff will be able to deal with professional problems-treating patients |
 | Reduce time loss | Flexibility of this project will reduce number of people waiting in rows for scheduling meetings or buying a medicine |
@@ -77,7 +77,7 @@ The following is a high-level overview of the phased approach:
 Milestones and their target completion dates will be modified, adjusted, and finalized as necessary to establish the baseline schedule.
 
 | Milestones/Deliverables | Target Date |
-| ------ | ------- |
+| :------ | :------- |
 | Project Charter | 28/02/2018 |
 | Project Plan Review and Completion | 05/03/2018 |
 | Project Kickoff | 01/07/2018 |
