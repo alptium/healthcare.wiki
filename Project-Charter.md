@@ -1,5 +1,5 @@
 
-Name: Centralized Healthcare
+ ## **Name:** Centralized Healthcare
 
 Project Description: The project enables the development of applications / portals for the needs of medical institutions and pharmacies that will greatly improve the conditions of healthcare of patients and also to improve access to key information for healthcare.
 
