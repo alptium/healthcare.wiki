@@ -38,7 +38,7 @@ Software Support - Provides all software support for the project- Katarina Rista
 Software Support - Provides all software support for the project- Branko Spalovic/Developer
 
 
-3.  Goals and Objectives
+## **3. Goals and Objectives**
 
 Business Goal/Objective	Description
 Accurate information	Web based tool will allow real-time and accurate interaction between doctors and patients
@@ -47,33 +47,34 @@ Reduce time loss	Flexibility of this project will reduce number of people waitin
 Well informed citizens	Correct and accurate information about all basic diseases, medicines and treatments that a patient can perform by himself
 
 
-3.1.Project Assumptions
+### **3.1.Project Assumptions**
 
 The following assumptions apply to the Healthcare Project. As project planning begins and more assumptions are identified, they will be added accordingly.
 
-•	All staff and employees will be trained accordingly in their respective data entry, timesheet, and reporting tasks on the new web-based system.
-•	User manual and basic training for using this system will be available to each citizen who wants to try.
-•	All members will provide necessary support for successful project completion.
-•	Project has executive-level support and backing.
+* All staff and employees will be trained accordingly in their respective data entry, timesheet and reporting tasks on the new web-based system.
+* User manual and basic training for using this system will be available to each citizen who wants to try.
+* All members will provide necessary support for successful project completion.
+* Project has executive-level support and backing.
 
-3.2 Project Constraints
+### **3.2 Project Constraints**
 
-•	According of the number of medical institution and pharmacies that should be supplied it would take mora time than planned for implementation of our system.
-•	Database for medications, diseases, symptoms is a variable- changes on daily basis so plan is to start with an ordinary and the most needed functionalities and later to upgrade the database so it could cover most of mentioned.
-•	The approach should be as simple as an ordinary citizen so it should be done some kind of research to be clear about the complexity of the application and it’s use.
-•	So, the implementation will be done progressively so all the problems and difficulties could be resolved best way possible.
+* According of the number of medical institution and pharmacies that should be supplied it would take more time than planned for implementation of our system.
+* Database for medications, diseases, symptoms is a variable- changes on daily basis so plan is to start with an ordinary and the most needed functionalities and later to upgrade the database so it could cover most of mentioned.
+* The approach should be as simple as an ordinary citizen so it should be done some kind of research to be clear about the complexity of the application and it’s use.
+* So, the implementation will be done progressively so all the problems and difficulties could be resolved best way possible.
 
- 	3.3 Technology Migration
+ ### **3.3 Technology Migration**
 
 The following is a high-level overview of the phased approach:
-•	Phase I: Main functionalities that refers to doctor/patient interaction.
-•	Phase II: Database of all available patients (It will be updated constantly).
-•	Phase III: The main database for diseases, medicines and symptoms.
-•	Phase IV: Developing application which will provide all these functionalities. 
-•	Phase V: Implementation, testing and training.
+
+* Phase I: Main functionalities that refers to doctor/patient interaction.
+* Phase II: Database of all available patients (It will be updated constantly).
+* Phase III: The main database for diseases, medicines and symptoms.
+* Phase IV: Developing application which will provide all these functionalities. 
+* Phase V: Implementation, testing and training.
 
 
-4.Major Project Milestones
+## **4.Major Project Milestones**
 
 Milestones and their target completion dates will be modified, adjusted, and finalized as necessary to establish the baseline schedule.
 
@@ -98,6 +99,6 @@ Phase V Complete	            20/06/2018
 Closeout/Project Completion	    25/06/2018
 
 
-5. Summary
+## **5. Summary**
 
 As already said, this paper proposes a practical method that each citizen with the access to the Internet can use to solve basic problems related to various procedures in the health care, and to identify the best benefit designs to encourage appropriate health care delivery and use. This method could also be of value to institutions in other countries that are considering implementing programs to improve citizens health. The main vision of our team is to encourage people to take care of themselves and all trough well based information, easily founded and primarily, 100 % correct and accurate.  Also, trough helping patients, helping our medical personnel and finally improving medical care in our country in general.
