@@ -37,11 +37,12 @@ Various options and alternatives were analyzed to determine the best way to reso
 
 ## **3. Goals and Objectives**
 
-Business Goal/Objective	Description
-Accurate information	Web based tool will allow real-time and accurate interaction between doctors and patients
-Improve staff efficiency	With less paperwork staff will be able to deal with professional problems-treating patients
-Reduce time loss	Flexibility of this project will reduce number of people waiting in rows for scheduling meetings or buying a medicine
-Well informed citizens	Correct and accurate information about all basic diseases, medicines and treatments that a patient can perform by himself
+| Business Goal/Objective | Description |
+| -------- | ------- |
+| Accurate information | Web based tool will allow real-time and accurate interaction between doctors and patients |
+| Improve staff efficiency | With less paperwork staff will be able to deal with professional problems-treating patients |
+| Reduce time loss | Flexibility of this project will reduce number of people waiting in rows for scheduling meetings or buying a medicine |
+| Well informed citizens | Correct and accurate information about all basic diseases, medicines and treatments that a patient can perform by himself |
 
 
 ### **3.1.Project Assumptions**
@@ -75,25 +76,17 @@ The following is a high-level overview of the phased approach:
 
 Milestones and their target completion dates will be modified, adjusted, and finalized as necessary to establish the baseline schedule.
 
-Milestones/Deliverables	           Target Date
-
-Project Charter	                    28/02/2018
-
-Project Plan Review and Completion  05/03/2018
-
-Project Kickoff	                    01/07/2018
-
-Phase I Complete	            31/03/2018
-
-Phase II Complete	            30/04/2018
-
-Phase III Complete	            30/05/2018
-
-Phase IV Complete	            10/06/2018
-
-Phase V Complete	            20/06/2018
-
-Closeout/Project Completion	    25/06/2018
+| Milestones/Deliverables | Target Date |
+| ------ | ------- |
+| Project Charter | 28/02/2018 |
+| Project Plan Review and Completion | 05/03/2018 |
+| Project Kickoff | 01/07/2018 |
+| Phase I Complete | 31/03/2018 |
+| Phase II Complete | 30/04/2018 |
+| Phase III Complete | 30/05/2018 |
+| Phase IV Complete | 10/06/2018 |
+| Phase V Complete | 20/06/2018 |
+| Closeout/Project Completion |	25/06/2018 |
 
 
 ## **5. Summary**
