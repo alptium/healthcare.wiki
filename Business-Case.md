@@ -29,7 +29,7 @@ Various options and alternatives were analyzed to determine the best way to reso
 | Role| Description | Name/Title | 
 | ----------------- | ---------- | ------ |     	                                       
 | Project Manager/Team Leader  | Manages the business case and project team | Vasilija Joksimovic/Team Lead and Developer |       
-| Project Advisor | Advises team on process improvement technique and regarding technical aspects of the project  | Valentina Cupac/ Team lead/ Developer |
+| Project Advisor | Advises team on process improvement technique and regarding technical aspects of the project  | Valentina Cupac/ Team Advisor |
 | Software Support | Provides all software support for the project | Tamara Sevic/Developer |
 | Software Support | Provides all software support for the project | Katarina Ristanovic/Developer |
 | Software Support | Provides all software support for the project | Branko Spalovic/Developer |
