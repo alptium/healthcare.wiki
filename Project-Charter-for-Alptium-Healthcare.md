@@ -1,9 +1,14 @@
 
- **Name:** Centralized Healthcare
+ ## **Name** 
 
-**Project Description:**  The project enables the development of applications / portals for the needs of medical institutions and pharmacies that will greatly improve the conditions of healthcare of patients and also to improve access to key information for healthcare.
+Centralized Healthcare
 
-**Project Objective:** Secure information and more accessible healthcare
+## **Project Description** 
+
+ The project enables the development of applications / portals for the needs of medical institutions and pharmacies that will greatly improve the conditions of healthcare of patients and also to improve access to key information for healthcare.
+
+## **Project Objective** 
+Secure information and more accessible healthcare
 
 **Project Manager:** Vasilija Joksimovic
 
