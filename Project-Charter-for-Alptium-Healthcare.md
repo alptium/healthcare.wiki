@@ -10,16 +10,18 @@ Centralized Healthcare
 ## **Project Objective** 
 Secure information and more accessible healthcare
 
-**Project Manager:** Vasilija Joksimovic
+## **Project Manager** 
+Vasilija Joksimovic
 
-**Project Scope:** Coverage of main medical institutions and pharmacies and availability to all citizens that have approach to the Internet
+## **Project Scope**
+ Coverage of main medical institutions and pharmacies and availability to all citizens that have approach to the Internet
 
-**Success Factors:**  
+## **Success Factors**  
 * medical institution and pharmacies support 
 *  easy access to the application
 *  constantly updating database
 
-**Identified Stakeholders:**
+## **Identified Stakeholders**
 * Project manager
 * Team members
 * Medical institutions
@@ -27,19 +29,22 @@ Secure information and more accessible healthcare
 * Private clinics
 * Clients-patients
 
-**Assumption:** Online getting of accurate and correct information regarding healthcare
+## **Assumption** 
+Online getting of accurate and correct information regarding healthcare
 
-**Constraints:** Great number of users planned and also great database needed for completion of project
+## **Constraints** 
+Great number of users planned and also great database needed for completion of project
 
-**Tentative Time estimates:** 4 months
+## **Tentative Time estimates** 
+4 months
 
-**Identified risk for the project:** 
+## **Identified risk for the project** 
 * System must be secure
 * System must be accurate and precise
 * No defined description of disease, symptoms or medicine in our database
 * Uncontrolled usage of medical personnel-abuse in different purposes
 
-Signature of the project manager and project sponsor
+## Signature of the project manager and project sponsor
 
 __________________________________
 Project Manager
